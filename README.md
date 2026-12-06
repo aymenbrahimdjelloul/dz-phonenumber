@@ -27,7 +27,7 @@ The project provides both a Python interface and a command-line interface (CLI),
 Clone the repository:
 
 ```bash
-git clone https://github.com/aymenbrahimdjelloul/algerian-phone-number-parser.git
+git clone https://github.com/aymenbrahimdjelloul/dz-phonenumber.git
 ```
 
 Navigate to the project directory:
@@ -49,13 +49,13 @@ pip install -r requirements.txt
 Analyze an Algerian phone number:
 
 ```bash
-python algerian_phone_cli.py 0555123456
+python dz-phonenumber.py 0555123456
 ```
 
 You can also use international formatting:
 
 ```bash
-python algerian_phone_cli.py "+213 555 12 34 56"
+python dz-phonenumber.py "+213 555 12 34 56"
 ```
 
 ### JSON Output
@@ -63,13 +63,13 @@ python algerian_phone_cli.py "+213 555 12 34 56"
 Export the results as JSON:
 
 ```bash
-python algerian_phone_cli.py 0555123456 --json
+python dz-phonenumber.py 0555123456 --json
 ```
 
 ### Disable Colors
 
 ```bash
-python algerian_phone_cli.py 0555123456 --no-color
+python dz-phonenumber.py 0555123456 --no-color
 ```
 
 ### Interactive Mode
@@ -77,7 +77,7 @@ python algerian_phone_cli.py 0555123456 --no-color
 Launch the interactive prompt:
 
 ```bash
-python algerian_phone_cli.py
+python dz-phonenumber.py
 ```
 
 Enter a phone number and press Enter to analyze it.
@@ -89,44 +89,20 @@ Type `q`, `quit`, or `exit` to close the interactive session.
 Display information about the application:
 
 ```bash
-python algerian_phone_cli.py --about
+python dz-phonenumber.py --about
 ```
 
 Display the version:
 
 ```bash
-python algerian_phone_cli.py --version
+python dz-phonenumber.py --version
 ```
 
 Display available arguments:
 
 ```bash
-python algerian_phone_cli.py --help
+python dz-phonenumber.py --help
 ```
-
-## 🖥️ Building a Standalone Executable
-
-You can package the CLI into a standalone executable using PyInstaller.
-
-Install PyInstaller:
-
-```bash
-pip install pyinstaller
-```
-
-Build the executable:
-
-```bash
-pyinstaller --onefile --name algerian_phone algerian_phone_cli.py
-```
-
-The generated executable will be available in:
-
-```text
-dist/algerian_phone.exe
-```
-
-You can then run it directly without manually launching Python.
 
 ## 📁 Project Structure
 
