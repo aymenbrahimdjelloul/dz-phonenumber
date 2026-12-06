@@ -1,4 +1,4 @@
-# Algerian Phone Number Parser 🇩🇿
+r# Algerian Phone Number Parser 🇩🇿
 
 A Python-based Algerian phone number parsing and validation tool. It identifies Algerian phone numbers and extracts useful information, including number type, carrier details, geographical location, and formatting.
 
@@ -109,8 +109,8 @@ python dz-phonenumber.py --help
 ```text
 algerian-phone-number-parser/
 │
-├── algerian_phone_cli.py
-├── __dz_phone_number.py
+├── interface.py
+├── _dz_phone_number.py
 ├── requirements.txt
 ├── README.md
 └── LICENSE
